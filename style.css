@@ -1,0 +1,47 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+}
+body{
+    background-color: black;
+    background-image: url("https://thumbs.dreamstime.com/z/luxurious-design-dressing-room-huge-house-generative-ai-295214782.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background: index linear-gradient(rgba);
+    background-position: right bottom;
+    background-attachment: fixed;
+}
+img{
+    height: 400px;
+    width: 400px;
+}
+#show{
+    flex-direction: column;
+}
+@media screen (max-width: 48;){
+    body{
+        background-color: black;
+        colour:white;
+    }
+}
+ @media only screen and(min-width:48px) {
+    body{
+        background-color: blue;
+        color: red;
+    }
+ } 
+ *{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aqua;
+ }
+table{
+    padding: 5px;
+    border: 1px greenyellow;
+    border-collapse:collapse;
+}
+
+ 
+  
+
+    
+}
